@@ -1,0 +1,48 @@
+{
+  "name": "SynapseFlow AI Copilot",
+  "short_name": "SynapseFlow",
+  "description": "On-Device NPU Desk Copilot & iQOO Office Kit FastLink Bridge",
+  "start_url": "/mobile",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#080C14",
+  "theme_color": "#FF6B00",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "categories": ["productivity", "utilities", "developer"],
+  "shortcuts": [
+    {
+      "name": "Ambient Meeting STT",
+      "url": "/mobile?tab=ambient",
+      "description": "Start ambient speech recording"
+    },
+    {
+      "name": "Snap Whiteboard",
+      "url": "/mobile?tab=vision",
+      "description": "Scan physical whiteboard"
+    },
+    {
+      "name": "Touch Deck",
+      "url": "/mobile?tab=deck",
+      "description": "Tactile desk macros"
+    }
+  ]
+}
